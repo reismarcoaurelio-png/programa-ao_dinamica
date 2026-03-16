@@ -159,6 +159,8 @@ function construirInterface(){
         let div=document.createElement("div");
         div.className="estagio";
         div.innerHTML+="<h3>Estágio "+i+"</h3>";
+        div.innerHTML += "<button onclick='corrigir()'>Corrigir</button>"
+
 
         let tabela="<table><tr>";
 
@@ -215,6 +217,7 @@ function construirSolucao(){
     }
 
     html+="<br><br>Lucro Total: <input type='number' id='lucroTotal'>";
+    html+= "<button onclick='corrigir()'>Corrigir</button>";
     html+="</div>";
 
     div.innerHTML=html;
